@@ -1,0 +1,23 @@
+{
+  "name": "playwright_typescript_using_ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarabjeetqaautomation/playwright_typescript_using_AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sarabjeetqaautomation/playwright_typescript_using_AI/issues"
+  },
+  "homepage": "https://github.com/sarabjeetqaautomation/playwright_typescript_using_AI#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
